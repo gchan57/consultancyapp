@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "512600767142",
+    "firebase_url": "https://consproj-e3746-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "consproj-e3746",
+    "storage_bucket": "consproj-e3746.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:512600767142:android:d1aab7f96848b94f3e1267",
+        "android_client_info": {
+          "package_name": "com.example.garagesense"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAnW8iwZMITbvJMyVMSVVCBiu81hgTgcDo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
